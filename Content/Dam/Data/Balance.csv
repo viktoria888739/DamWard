@@ -1,0 +1,2 @@
+---,MaxHealth,TrapDamage,HealAmount,DamageCooldown,WalkSpeed,JumpZVelocity,GravityScale,WorldSlowDuration,WorldSlowFactor,PhaseDuration,PlayerSlowDuration,PlayerSlowFactor,MysteryBuffChance,AttackDamage,AttackRange,AttackCooldown,WoodHitPoints,MinRooms,MaxRooms
+Default,100,10,40,0.85,640,560,1.35,5,0.4,4.5,3.5,0.55,0.66,1,175,0.42,2,6,10
